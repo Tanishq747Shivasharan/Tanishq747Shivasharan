@@ -10,6 +10,7 @@
 - DSA-in-C/C++ with strivers-a2z-dsa-course
 - Anomex - DBACM with ML powered anomaly detection [View Project](https://github.com/krantiingle07/Anomex.git)
 - NetForge - firewall rule set manager [View Project](https://github.com/AyushBage/NetForge.git)
+- Variance - IT Project Delay & Performance Analytics [View Project](https://github.com/Tanishq747Shivasharan/Variance.git)
 
 <img align="right" src="github profile.png" width="260">
 
