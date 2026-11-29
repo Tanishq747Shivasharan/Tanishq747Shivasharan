@@ -30,7 +30,7 @@
 ###  Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
 </p>
 
 </td>
